@@ -337,7 +337,7 @@ body[data-page="realisations"] .ph{aspect-ratio:1/1!important}body[data-page="re
 <p><b>Travaux.</b> Les travaux présentés sur ce site sont réalisés par les sociétés du groupe SINOPIA à Ajaccio (Sinopia Placo, Sinopia Peinture, Sinopia Cuisines Aménagements). Leurs coordonnées complètes figurent sur les devis et les factures.</p>
 <p><b>Assurances.</b> Responsabilité civile professionnelle et garantie décennale souscrites auprès de Generali. Attestations disponibles sur demande.</p>
 <p><b>Hébergement.</b> GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis. Nom de domaine : OVH SAS, 2 rue Kellermann, 59100 Roubaix.</p>
-<p><b>Données personnelles.</b> Ce site ne collecte ni ne stocke aucune donnée personnelle et ne dépose aucun cookie. Le formulaire de contact prépare un message dans votre application WhatsApp ou votre messagerie, que vous seul décidez d'envoyer. Pour toute question sur vos données : sinopia2a@orange.fr.</p>
+<p><b>Données personnelles.</b> Ce site ne dépose aucun cookie et ne stocke aucune donnée personnelle. Sa fréquentation est mesurée de façon anonyme par Cloudflare Web Analytics, sans cookie ni suivi individuel. Le formulaire de contact prépare un message dans votre application WhatsApp ou votre messagerie, que vous seul décidez d'envoyer. Pour toute question sur vos données : sinopia2a@orange.fr.</p>
 <p><b>Crédits.</b> Photographies : SINOPIA. Fond de carte : © les contributeurs d'OpenStreetMap.</p>
 </div></div></section>
 
@@ -362,5 +362,6 @@ function msg(){var d=new FormData(f);return 'Bonjour Sinopia,\nJe souhaite un de
 window.__devisUrl=function(v){var m=msg();return v==='mail'?'mailto:sinopia2a@orange.fr?subject='+encodeURIComponent('Demande de devis')+'&body='+encodeURIComponent(m):'https://wa.me/33609548752?text='+encodeURIComponent(m);};
 f.addEventListener('submit',function(ev){ev.preventDefault();var v=(ev.submitter&&ev.submitter.value)||via;var u=window.__devisUrl(v);if(v==='mail'){window.location.href=u;}else{window.open(u,'_blank','noopener');}});})();
 </script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "253fabd086bb49aa9ff0b558419491eb"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
